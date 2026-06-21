@@ -1,0 +1,1 @@
+uv add --link-mode=copy mcp[CLI]
